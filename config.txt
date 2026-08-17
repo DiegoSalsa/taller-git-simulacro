@@ -1,0 +1,3 @@
+ENTORNO=desarrollo
+PUERTO=3000
+MENSAJE=Configuracion inicial
